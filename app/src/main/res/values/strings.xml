@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Android UI Testing</string>
+    <string name="city_name">City Name</string>
+    <string name="back_to_main">Back to Main</string>
+</resources>
